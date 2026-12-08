@@ -10,8 +10,8 @@ interface Emission {
 
 /**
  * Subscribes to the workspace auth store's token observable. `null` means the Studio has no
- * token it can hand to a third party (cookie-only session, or a Studio older than 5.30.0 in
- * `dual` login mode). `retryKey` forces a fresh subscription, which is what "Retry" does.
+ * token it can hand to a third party (cookie-only session). `retryKey` forces a fresh
+ * subscription, which is what "Retry" does.
  */
 export function useSanityToken(retryKey = 0): SanityTokenState {
   const {auth} = useWorkspace()
