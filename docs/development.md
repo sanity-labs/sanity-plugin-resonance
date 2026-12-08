@@ -103,4 +103,4 @@ GitHub Actions via npm [trusted publishing](https://docs.npmjs.com/trusted-publi
 3. Merge the Version Packages PR. `release.yml` runs again and publishes to npm.
 
 `pnpm build` is run by `prepublishOnly`, `files` is `dist` only, and the peer range is
-`sanity ^5.30.0 || ^6.0.0-0`.
+`sanity ^5.30.0 || ^6.0.0`.
