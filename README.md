@@ -60,7 +60,7 @@ it. Before anyone can run a test, Resonance must accept Sanity Studio sessions, 
 email must have access to that account. Your Resonance contact sets that up too; the panel tells
 editors when access is missing. [docs/auth.md](docs/auth.md) has the details, including the one
 Studio setting worth knowing about (`auth.loginMethod: 'token'`). The Studio itself needs `sanity`
-5.30 or newer.
+6.27 or newer, on v6 or v7.
 
 ## Make it better
 

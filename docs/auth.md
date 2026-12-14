@@ -23,7 +23,7 @@ re-checked on every request, so removing someone takes effect immediately.
 
 **In the Studio**
 
-- `sanity` 5.30.0 or newer.
+- `sanity` 6.27.0 or newer, on v6 or v7.
 - A token for the plugin to forward. The Studio only stores one when an editor actually goes
   through the login flow on that origin. With the default `auth.loginMethod` (`dual`), a Studio
   that can reach a valid Sanity cookie signs the editor in without the login flow, so there is no

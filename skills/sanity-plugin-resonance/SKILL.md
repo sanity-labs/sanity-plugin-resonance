@@ -19,8 +19,8 @@ Before writing config, look at:
 
 - `sanity.config.ts` (or `.js`): where plugins are registered, the `auth` block, and whether
   `document.inspectors` is already customised.
-- The `sanity` version in `package.json`. The plugin needs `>= 5.30.0`. Older Studios need
-  `auth: {loginMethod: 'token'}` added to the config; say so explicitly.
+- The `sanity` version in `package.json`. The plugin needs `^6.27.0 || ^7.0.0`. Older Studios
+  must upgrade `sanity` first; say so explicitly.
 - The schema types that carry editorial content (blog posts, articles, docs pages, landing pages).
   For each candidate, note the type name, the title field, the main Portable Text field(s), the
   slug field, and how the site builds the public URL for it (look for URL resolvers, `getUrl`,
